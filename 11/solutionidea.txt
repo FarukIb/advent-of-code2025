@@ -1,0 +1,9 @@
+i just assumed the graph was a DAG, which means you can do 
+dynamic programming on it in the order of the topological sort
+
+For the first part the DP is just keeping track of how many
+ paths there are for each node
+
+For second part I just kept track of the number of paths from each node
+in the cases where the paths go through no important nodes, just the first important node,
+just the second imporant node and the case where the paths go through both nodes.

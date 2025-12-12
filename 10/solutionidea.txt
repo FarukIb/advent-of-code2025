@@ -1,0 +1,6 @@
+for first part (main.cpp) just do BFS, where a
+node is a state of the light switches and edges are button presses
+
+tried a bunch of brute force stuff before i realised it's just linear algebra
+final idea was to solve the system and brute force the free terms then check if the solution vector
+is made up of positive integers
