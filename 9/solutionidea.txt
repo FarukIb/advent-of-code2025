@@ -1,0 +1,4 @@
+// idea is that if you just compress the coordinates of the
+// polygon you can do a dfs to determine which cells are not inside the polygon
+// then just 2D prefix sums to determine in o(1) if a rectangle is completely inside
+// probably could work without the 2d prefix sums
